@@ -6,7 +6,7 @@ and the date it was read. Verified on **2026-07-31**.
 
 **Who maintains this and why that matters.** This repo is maintained by
 RightNow AI, which sells GPU kernel optimization at
-[runinfra.ai](https://runinfra.ai). We make money when people run models on
+[rightnowai.co](https://www.rightnowai.co). We make money when people run models on
 their own GPUs. That is a direct conflict of interest with the question this
 repo answers, so read the numbers adversarially.
 
@@ -1276,4 +1276,4 @@ Price and throughput PRs need the checklists in
 [CONTRIBUTING.md](CONTRIBUTING.md).
 
 Maintained by RightNow AI. We sell GPU kernel optimization at
-[runinfra.ai](https://runinfra.ai).
+[rightnowai.co](https://www.rightnowai.co).
